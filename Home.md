@@ -76,12 +76,12 @@ La siguiente máquina de estados muestra la forma en la quese realiza el control
 
 ![Máquina de estados para controlar los Leds RGB](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/controlled.png)
 
-READY: Estado de reposo y reinicio del módulo.
-READ: Toma el color enviado por software y evalúa su valor para establecer un valor de timer para generar una señal con un ciclo útil especifico.
-H0, H1: Estados de señal en alto por el tiempo determinado anteriormente en timer, al terminar su proceso definen un nuevo valor de timer que será usado en el estado L1.
-L1: Estados de señal en nivel bajo durante el tiempo determinado anteriormente en timer.
-COUNT: Cuenta los leds que se han recorrido, sedecide si se acaba el proceso o si es necesario repetir los pasos anteriores.
-RESET: Pone en espera la máquina de estados, al terminar envía una señal de done, pone en 0 el timer y pone la cuenta de leds en 0.
++READY: Estado de reposo y reinicio del módulo.
++READ: Toma el color enviado por software y evalúa su valor para establecer un valor de timer para generar una señal con un ciclo útil especifico.
++H0, H1: Estados de señal en alto por el tiempo determinado anteriormente en timer, al terminar su proceso definen un nuevo valor de timer que será usado en el estado L1.
++L1: Estados de señal en nivel bajo durante el tiempo determinado anteriormente en timer.
++COUNT: Cuenta los leds que se han recorrido, se decide si se acaba el proceso o si es necesario repetir los pasos anteriores.
++RESET: Pone en espera la máquina de estados, al terminar envía una señal de done, pone en 0 el timer y pone la cuenta de leds en 0.
 
 #### Control Registros de Desplazamiento
 
