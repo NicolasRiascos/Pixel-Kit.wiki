@@ -68,7 +68,7 @@ La ventaja de los encoder en cuadratura es que, además de detectar la posición
 ***
 ### Diagrama de conexión y circuitos
 
-
+***
 ### Control de componentes
 
 #### Control de Leds
