@@ -96,4 +96,4 @@ La siguiente máquina de estados muestra la forma en la quese realiza el control
 ***
 ## Pruebas de funcionamiento
 
-![Prueba selección de color y de posición](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Prueba-completa.mp4)
+![Prueba selección de color y de posición](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/prueba-com%E1%B9%95leta.gif)
