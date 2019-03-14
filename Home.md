@@ -22,6 +22,8 @@ El dispositivo consta de un tablero con una cuadrícula diseñada para introduci
 
 ![Pixel Kit](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/pixel.png)
 
+El pixel Kit desarrollado como prototipo consta de un panel de 64 leds RGB.
+
 ***
 ## Especificaciones
 
@@ -90,5 +92,8 @@ La siguiente máquina de estados muestra la forma en la quese realiza el control
 ### Mapas De Registro
 
 ### Mapas De Memoria
+
+***
+##Pruebas de funcionamiento
 
 
