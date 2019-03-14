@@ -11,13 +11,18 @@
 
 Cifras alarmantes sugieren que el 48% total de la población mundial hace uso constante de dispositivos móviles, de ese segmento de la población 78% son jóvenes. El uso excesivo de dispositivos móviles en personas jóvenes, especialmente en niños en proceso de crecimiento, puede desembocar en déficit de atención, falta de sueño y en efectos negativos persistentes en el desarrollo del lenguaje, en la habilidad para leer y en la memoria a corto plazo. Por esto nace la idea de desarrollar un juguete didáctico que permita a los niños desarrollar su creatividad mientras se acercan al mundo de la tecnología de una manera segura.
 
-
 ***
 ## ¿Qué es?
 **PIXEL KIT** es un tablero de diseño electrónico interactivo en el que el niño podrá disponer de una amplia gama de colores para hacer dibujos punto a punto mediante la introducción de tubos transparentes en una rejilla iluminada por un panel de leds multicolor, de esta manera el niño podrá desarrollar su creatividad y motricidad fina de manera simultánea
 
+***
 ## Descripción
 
 El dispositivo consta de un tablero con una cuadrícula diseñada para introducir pequeños cilindros de acrílico transparentes, detrás de la cual se tendrá una matriz de leds RGB. Antes de ingresar cada cilindro el niño tiene la opción de seleccionar el color con el que desea que este sea iluminado, de forma que al ingresar el cilindro el tablero lo detecte y encienda de inmediato el led en el color deseado, permitiéndole de esta manera hacer cualquier diseño que desee. Además se tendrá la opción de exportar el diseño hecho por el niño a un formato para impresión.
 
 ![Pixel Kit](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/pixel.png)
+
+***
+## Especificaciones
+
+### Componentes
