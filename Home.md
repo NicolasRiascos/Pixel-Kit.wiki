@@ -51,3 +51,5 @@ en “low” y el clock enable en “high” durante el periodo de adquisición 
 durante el proceso de trabajo.
 
 Este registro de desplazamiento se utiliza para poder sensar los 64 interruptores de posición del Pixel Kit (a través de una única entrada en la tarjeta de control), que determinan donde se ingresa un tubo acrílico para poder iluminar el led correspondiente.
+
+![74HC165 configuración PISO](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/74hc165.png)
