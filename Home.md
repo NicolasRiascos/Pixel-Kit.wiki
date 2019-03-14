@@ -27,7 +27,7 @@ El dispositivo consta de un tablero con una cuadrícula diseñada para introduci
 
 ### Componentes
 
-1. **WS2812B LEDs:**
+* **WS2812B LEDs:**
 
 Son LED que disponen de lógica integrada, por lo que es posible variar el color de cada LED de forma individual.
 Cada LED dispone de un integrado que almacena 3 bytes, que corresponden con los 3 colores del RGB. Cuando un LED recibe un flujo de bytes, almacena los últimos bytes recibidos y trasmite los demás al siguiente LED. Finalmente, con una señal de “resetcode” cada LED muestra el último valor almacenado.
@@ -40,7 +40,7 @@ La transmisión de 0 y 1 se realiza mediante señales pulsadas temporizadas.
 
 ![Transmisión de información](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/arduino-ws2812b-funcionamiento.png)
 
-1. **Registro Paralelo Serial 74HC165**
+* **Registro Paralelo Serial 74HC165**
 
 Es un shift register de 8 bits el cual puede ser configurado como un serial-in,
 serial-out (SISO) o parallel-in, serial-out (PISO). El comportamiento SISO se obtiene cuando las
@@ -53,3 +53,12 @@ durante el proceso de trabajo.
 Este registro de desplazamiento se utiliza para poder sensar los 64 interruptores de posición del Pixel Kit (a través de una única entrada en la tarjeta de control), que determinan donde se ingresa un tubo acrílico para poder iluminar el led correspondiente.
 
 ![74HC165 configuración PISO](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/74hc165.png)
+
+* Encoder Rotativo
+
+Un encoder rotativo es un dispositivo genérico que permite determinar la posición y velocidad angular de un accionamiento, y registrar la medición desde un procesador.
+ste tipo de encoder rotativo es un dispositivo incremental que proporciona un pulso digital cada vez que el encoder gira un determinado ángulo. El número de pulsos por vuelta depende del encoder empleado, siendo habitual 256 pulsos/vuelta.
+Internamente el encoder está formado por dos escobillas que deslizan sobre una pista de metálica con divisiones. Al girar el eje, una pequeña bola metálica cierra el contacto, actuando como un pulsador.
+Normalmente disponen de dos salidas formando un sistema equivalente a disponer dos pulsadores (Canal A y B). Estos pulsadores están desplazados uno respecto al otro, formando lo que se denomina un encoder en cuadratura.
+En un encoder en cuadratura existe un desfase entre ambos sensores de forma que la señal que producen está desplazada 90º eléctricos. Gráficamente, la señal de ambos canales respecto al ángulo girado sería la siguiente.
+
