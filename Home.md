@@ -26,3 +26,6 @@ El dispositivo consta de un tablero con una cuadrícula diseñada para introduci
 ## Especificaciones
 
 ### Componentes
+
+1. WS2812B LEDs:
+son LED que disponen de lógica integrada, por lo que es posible variar el color de cada LED de forma individual.
