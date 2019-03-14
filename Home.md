@@ -18,4 +18,6 @@ Cifras alarmantes sugieren que el 48% total de la población mundial hace uso co
 
 ## Descripción
 
+El dispositivo consta de un tablero con una cuadrícula diseñada para introducir pequeños cilindros de acrílico transparentes, detrás de la cual se tendrá una matriz de leds RGB. Antes de ingresar cada cilindro el niño tiene la opción de seleccionar el color con el que desea que este sea iluminado, de forma que al ingresar el cilindro el tablero lo detecte y encienda de inmediato el led en el color deseado, permitiéndole de esta manera hacer cualquier diseño que desee. Además se tendrá la opción de exportar el diseño hecho por el niño a un formato para impresión.
+
 ![Pixel Kit](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/pixel.png)
