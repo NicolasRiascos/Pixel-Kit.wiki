@@ -27,5 +27,12 @@ El dispositivo consta de un tablero con una cuadrícula diseñada para introduci
 
 ### Componentes
 
-1. WS2812B LEDs:
+1. **WS2812B LEDs:**
 > Son LED que disponen de lógica integrada, por lo que es posible variar el color de cada LED de forma individual.
+Cada LED dispone de un integrado que almacena 3 bytes, que corresponden con los 3 colores del RGB. Cuando un LED recibe un flujo de bytes, almacena los últimos bytes recibidos y trasmite los demás al siguiente LED. Finalmente, con una señal de “resetcode” cada LED muestra el último valor almacenado.
+
+La transmisión de 0 y 1 se realiza mediante señales pulsadas temporizadas.
+
+- Un 0 se realiza por un pulso HIGH de 0,35 us, seguido de un periodo LOW de 0,9.
+- Un 1 se realiza por un pulso HIGH de 0,9us y LOW 0,35us.
+- El “resetcode” se manda como una señal LOW de 50us.
