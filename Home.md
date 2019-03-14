@@ -64,3 +64,8 @@ En un encoder en cuadratura existe un desfase entre ambos sensores de forma que 
 La ventaja de los encoder en cuadratura es que, además de detectar la posición y la velocidad, permiten determinar el sentido de giro.Si se toma como origen de eventos los flancos de subida o bajada del Canal A. Al girar en el sentido CW, se producirán los eventos t0, t1, t2, t3… tn. Si en estos eventos se mira el Canal B,la señal A es siempre inversa al Canal B. Si invertimos el sentido de giro, e igualmente tomamos como referencia los flancos de bajada o subida del Canal A, vemos que en los instantes (t0, t1, t2, t3… tn) la señal del Canal A y B son siempre idénticas.
 
 ![Salidas Encoder](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/encoder.png)
+
+***
+### Diagrama de conexión
+
+
