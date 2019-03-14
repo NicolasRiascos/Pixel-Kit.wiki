@@ -39,3 +39,15 @@ La transmisión de 0 y 1 se realiza mediante señales pulsadas temporizadas.
 - El “resetcode” se manda como una señal LOW de 50us.
 
 ![Transmisión de información](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/arduino-ws2812b-funcionamiento.png)
+
+1. **Registro Paralelo Serial 74HC165**
+
+Es un shift register de 8 bits el cual puede ser configurado como un serial-in,
+serial-out (SISO) o parallel-in, serial-out (PISO). El comportamiento SISO se obtiene cuando las
+entradas Shift/Load esta en “high” (equivalente a que el shift register no se encuentre procesando
+las entradas en paralelo) y el clock enable este en “low” (equivalente a que el integrado este
+sincronizado con el reloj); a su vez el comportamiento PISO se logra al tener la entrada Shift/Load
+en “low” y el clock enable en “high” durante el periodo de adquisición de datos y luego en “low”
+durante el proceso de trabajo.
+
+Este registro de desplazamiento se utiliza para poder sensar los 64 interruptores de posición del Pixel Kit (a través de una única entrada en la tarjeta de control), que determinan donde se ingresa un tubo acrílico para poder iluminar el led correspondiente.
