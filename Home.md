@@ -37,3 +37,5 @@ La transmisión de 0 y 1 se realiza mediante señales pulsadas temporizadas.
 - Un 0 se realiza por un pulso HIGH de 0,35 us, seguido de un periodo LOW de 0,9.
 - Un 1 se realiza por un pulso HIGH de 0,9us y LOW 0,35us.
 - El “resetcode” se manda como una señal LOW de 50us.
+
+![Transmisión de información](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/arduino-ws2812b-funcionamiento.png)
