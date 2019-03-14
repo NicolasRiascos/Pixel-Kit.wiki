@@ -18,4 +18,4 @@ Cifras alarmantes sugieren que el 48% total de la población mundial hace uso co
 
 ## Descripción
 
-![Pixel Kit](https://www.overleaf.com/project/5c64a007d27729498f368754/file/5c675281d34500530ba4b435)
+![Pixel Kit](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/pixel.png)
