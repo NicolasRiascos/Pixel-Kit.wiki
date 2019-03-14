@@ -66,7 +66,7 @@ La ventaja de los encoder en cuadratura es que, además de detectar la posición
 ![Salidas Encoder](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/encoder.png)
 
 ***
-### Diagrama de conexión
+### Diagrama de conexión y circuitos
 
 
 ### Control de componentes
@@ -82,4 +82,13 @@ H0, H1: Estados de señal en alto por el tiempo determinado anteriormente en tim
 L1: Estados de señal en nivel bajo durante el tiempo determinado anteriormente en timer.
 COUNT: Cuenta los leds que se han recorrido, sedecide si se acaba el proceso o si es necesario repetir los pasos anteriores.
 RESET: Pone en espera la máquina de estados, al terminar envía una señal de done, pone en 0 el timer y pone la cuenta de leds en 0.
+
+#### Control Registros de Desplazamiento
+
+
+***
+### Mapas De Registro
+
+### Mapas De Memoria
+
 
