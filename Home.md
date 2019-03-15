@@ -31,7 +31,7 @@ El pixel Kit desarrollado como prototipo consta de un panel de 64 leds RGB.
 
 * **WS2812B LEDs:**
 
-Son LED que disponen de lógica integrada, por lo que es posible variar el color de cada LED de forma individual.
+Son LEDs que disponen de lógica integrada, por lo que es posible variar el color de cada LED de forma individual.
 Cada LED dispone de un integrado que almacena 3 bytes, que corresponden con los 3 colores del RGB. Cuando un LED recibe un flujo de bytes, almacena los últimos bytes recibidos y trasmite los demás al siguiente LED. Finalmente, con una señal de “resetcode” cada LED muestra el último valor almacenado.
 
 La transmisión de 0 y 1 se realiza mediante señales pulsadas temporizadas.
