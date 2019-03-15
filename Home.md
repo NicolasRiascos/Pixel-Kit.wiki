@@ -105,5 +105,6 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 
 ***
 ## Pruebas de funcionamiento
+En el video se muestra el funcionamiento de las máquinas de estados para el control de los LEDs y del regirtro de desplazamiento, también se muestra el funcionamiento de la lectura del encoder. Como se ve con el encoder se selecciona el color con el que se desea iluminar los leds y luego con los pulsadores se eligen los LED a iluminar.
 
 ![Prueba selección de color y de posición](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/prueba-com%E1%B9%95leta.gif)
