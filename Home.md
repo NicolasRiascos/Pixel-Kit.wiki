@@ -139,4 +139,5 @@ En el video se muestra el funcionamiento de las máquinas de estados para el con
 
 ![Prueba selección de color y de posición](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/prueba-com%E1%B9%95leta.gif)
 
-<video src="https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Pixel_funcionando.mp4" width="320" height="200" controls preload></video>
+
+![Tablero Pixel Kit](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Pixel_funcionando%20(1).gif)
