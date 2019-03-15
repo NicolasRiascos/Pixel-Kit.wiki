@@ -35,6 +35,9 @@ El pixel Kit desarrollado como prototipo consta de un panel de 64 leds RGB.
 * **WS2812B LEDs:**
 
 Son LEDs que disponen de lógica integrada, por lo que es posible variar el color de cada LED de forma individual.
+![](A continuación se muestra el circuito de conexion del registro de desplazamiento 74HC165. P88, P93, P95 representan la conexión con los pines de la tarjeta de desarrollo MATRIX CREATOR. Q7 puede ir conectado a l pin DS (entrada serial) de otro regitro de desplazamiento, dando la posibilidad de leer mas sensores(botones), o al pin P99 de la MATRIX, en caso de ser el ultimo registro que se conecta en el arreglo.
+
+![](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/registro-desplazamiento-circuito.png)
 Cada LED dispone de un integrado que almacena 3 bytes, que corresponden con los 3 colores del RGB. Cuando un LED recibe un flujo de bytes, almacena los últimos bytes recibidos y trasmite los demás al siguiente LED. Finalmente, con una señal de “resetcode” cada LED muestra el último valor almacenado.
 
 La transmisión de 0 y 1 se realiza mediante señales pulsadas temporizadas.
