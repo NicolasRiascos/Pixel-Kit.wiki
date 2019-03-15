@@ -77,8 +77,11 @@ La ventaja de los encoder en cuadratura es que, además de detectar la posición
 
 * **Tratamiento Anti-Rebote**
 Con el uso del dispositivo Encoder, se acarrea un inconveniente proviniente del mismo dispositivo. Durante el giro del encoder, se presenta una elevacion en el voltaje de las salidas A y B que se mantienen durante un intervalo de tiempo, pero al inicio de este intervalo hay una perturbaciones que prevalencen brevemente, mostrando lecturas erroneas que entorpecen la medida, y siendo necesarios tener esta informacion desde que se recibe para determinar la direccion de giro, debe "tratarse" la señal.
-Para esto, se hace una correccion dentro de la recepcion de este dato por el Whisbone, el cual se conoce como Anti-Rebote (Debouncer). Esta correccion consiste en tomar el primer flanco de subida generado por cada salida y hacer un conteo esperando a que vuelva al nivel bajo logico. De esta manera, se toma el primer flanco de subida registrado al instante y con cada uno se hace la comparacion respectiva para el adecuado uso. 
-**Módulo Wi-Fi ESP8266**
+Para esto, se hace una correccion dentro de la recepcion de este dato por el Whisbone, el cual se conoce como Anti-Rebote (Debouncer). Esta correccion consiste en tomar el primer flanco de subida generado por cada salida y hacer un conteo esperando a que vuelva al nivel bajo logico. De esta manera, se toma el primer flanco de subida registrado al instante y con cada uno se hace la comparacion respectiva para el adecuado uso.
+
+* **Módulo Wi-Fi ESP-8266 ESP-1**
+
+Es un módulo de micro-controlador, especializado para hacer uso de una antena de Wi-Fi y su protocolo, haciendo comunicación serial, en este caso, del protocolo UART que integra el microprocesador LM32. 
 
 ***
 ### Diagrama de conexión y circuitos
