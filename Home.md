@@ -92,6 +92,7 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 
 <img src="https://camo.githubusercontent.com/..." data-canonical-src="https://github.com/NicolasRiascos/Pixel-Kit/blob/master/lectura_posiciones.png" width="200" height="400" />
 
+<img src="https://github.com/NicolasRiascos/Pixel-Kit/blob/master/lectura_posiciones.png" width="48">
 
 ***
 ### Mapas De Registro
