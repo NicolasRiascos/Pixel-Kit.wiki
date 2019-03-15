@@ -7,7 +7,7 @@
 + Edwin Aristides Yara Sandoval (eayaras@unal.edu.co)
 + Daniel Antonio Clavijo Sierra (daclavijos@unal.edu.co)
 + Maria Camila Teresa Abril (mtabrilb@unal.edu.co)
-+ Daniel Alejandro Rodriguez Chavez(daarodriguezchaunal.edu.co)
++ Daniel Alejandro Rodriguez Chavez(daarodriguezcha@unal.edu.co)
 
 ***
 ## Introducción
