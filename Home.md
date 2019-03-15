@@ -91,7 +91,7 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 <img src="https://github.com/NicolasRiascos/Pixel-Kit/blob/master/lectura_posiciones.png" width="500">
 
 + READY: Estado de reposo y reinicio del módulo.
-+ CARGA: Toma el color enviado por software y evalúa su valor para establecer un valor de timer para generar una señal con un ciclo útil especifico.
++ CARGA: Estado en el que se cargan los datos de las entradas paralelas al registro de desplazamiento.
 + H0, H1: Estados de señal en alto por el tiempo determinado anteriormente en timer, al terminar su proceso definen un nuevo valor de timer que será usado en el estado L1.
 + L1: Estados de señal en nivel bajo durante el tiempo determinado anteriormente en timer.
 + COUNT: Cuenta los leds que se han recorrido, se decide si se acaba el proceso o si es necesario repetir los pasos anteriores.
