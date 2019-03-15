@@ -90,6 +90,9 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 
 ![Maquina de estados para controlar el 74HC165](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/lectura_posiciones.png | width=100)
 
+<img src="https://camo.githubusercontent.com/..." data-canonical-src="https://github.com/NicolasRiascos/Pixel-Kit/blob/master/lectura_posiciones.png" width="200" height="400" />
+
+
 ***
 ### Mapas De Registro
 
