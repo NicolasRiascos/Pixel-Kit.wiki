@@ -96,6 +96,14 @@ A continuación se muestra el circuito de conexión del registro de desplazamien
 ![Diagrama de Flujo](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Diagrama%20en%20blanco.png)
 
 ***
+### Planteamiento de Funcionamiento del RTOS
+![RTOS](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/RTOS.png)
+
++ f_interfaz: Es la fase de la interfaz gráfica del usuario, la cual es la prioridad mantener, antes de hacer cualquier proceso.
++ f_proceso: Una vez tomada la decisión, la prioridad es el proceso, así se arrepienta el usuario en algún momento, una vez termine el proceso, el usuario puede hacer el cambio, por ello, esta tarea tendrá la mayor prioridad, una vez se habilite.
++ taskDone: variable interna y de entendimiento con el proceso que permite corroborar el orden que requerirá el flujo de prioridades.
+
+***
 ### Mapa de Memoria de Perifericos
 ![Diagrama de Flujo](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Mapa%20de%20Memoria.png)
 
