@@ -142,3 +142,7 @@ En el video se muestra el funcionamiento de las máquinas de estados para el con
 
 
 ![Tablero Pixel Kit](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Pixel_funcionando%20(1).gif)
+
+## Simulaciones
+
+![Simulación Modulo Read_buttons](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/simulacion_botones.png)
