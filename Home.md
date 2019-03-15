@@ -117,7 +117,7 @@ Se busca hacer una RTOS la cual tiene 2 puntos de prioridad las cuales son mante
 #### Control de Leds
 La siguiente máquina de estados muestra la forma en la que se realiza el control de la escritura de los 64 leds del panel de Pixel Kit
 
-![Máquina de estados para controlar los Leds RGB](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/controlled.png)
+![Máquina de estados para controlar los Leds RGB](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/controlLed.png)
 
 + READY: Estado de reposo y reinicio del módulo.
 + READ: Toma el color enviado por software y evalúa su valor para establecer un valor de timer para generar una señal con un ciclo útil especifico.
