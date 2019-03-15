@@ -88,7 +88,7 @@ La siguiente máquina de estados muestra la forma en la quese realiza el control
 #### Control Registros de Desplazamiento
 Para determinar en que secciones de la matriz de sensores se introduce un pixel acrílico se utiliza la siguiente máquina de estados para controlar el registro de desplazamiento.
 
-<img src="https://github.com/NicolasRiascos/Pixel-Kit/blob/master/lectura_posiciones.png" width="300">
+<img src="https://github.com/NicolasRiascos/Pixel-Kit/blob/master/lectura_posiciones.png" width="600">
 
 ***
 ### Mapas De Registro
