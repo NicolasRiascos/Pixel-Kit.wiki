@@ -56,27 +56,29 @@ Este registro de desplazamiento se utiliza para poder sensar los 64 interruptore
 
 ![74HC165 configuración PISO](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/74hc165.png)
 
-* Encoder Rotativo
+* *Encoder Rotativo*
 
-Un encoder rotativo es un dispositivo de amplio uso y de fácil adquisición```` que permite determinar la posición y velocidad angular de un accionamiento, y registrar la medición desde un procesador.
+Un encoder rotativo es un dispositivo de amplio uso y de facil adquisicion, que permite determinar la posición y velocidad angular de un accionamiento, y registrar la medición desde un procesador.
 Este tipo de encoder rotativo es un dispositivo incremental que proporciona un pulso digital cada vez que el encoder gira un determinado ángulo. El número de pulsos por vuelta depende del encoder empleado, siendo habitual 256 pulsos/vuelta.
-Internamente el encoder está formado por dos escobillas que deslizan sobre una pista de metálica con divisiones. Al girar el eje, una pequeña bola metálica cierra el contacto, actuando como un pulsador.
+Internamente, el encoder está formado por 2 escobillas que se deslizan sobre una pista de metálica con divisiones. Al girar el eje, una pequeña bola metálica cierra el contacto, actuando como un pulsador.
 Normalmente disponen de dos salidas formando un sistema equivalente a disponer dos pulsadores (Canal A y B). Estos pulsadores están desplazados uno respecto al otro, formando lo que se denomina un encoder en cuadratura.
 En un encoder en cuadratura existe un desfase entre ambos sensores de forma que la señal que producen está desplazada 90º eléctricos.
 La ventaja de los encoder en cuadratura es que, además de detectar la posición y la velocidad, permiten determinar el sentido de giro.Si se toma como origen de eventos los flancos de subida o bajada del Canal A. Al girar en el sentido CW, se producirán los eventos t0, t1, t2, t3… tn. Si en estos eventos se mira el Canal B,la señal A es siempre inversa al Canal B. Si invertimos el sentido de giro, e igualmente tomamos como referencia los flancos de bajada o subida del Canal A, vemos que en los instantes (t0, t1, t2, t3… tn) la señal del Canal A y B son siempre idénticas.
 
+
+* Tratamiento Anti-Rebote
+Con el uso del dispositivo Encoder, se acarrea un inconveniente proviniente del mismo dispositivo. Durante el giro del encoder, se presenta una elevacion en el voltaje de las salidas A y B que se mantienen durante un intervalo de tiempo, pero al inicio de este intervalo hay una perturbaciones que prevalencen brevemente, mostrando lecturas erroneas que entorpecen la medida, y siendo necesarios tener esta informacion desde que se recibe para determinar la direccion de giro, debe "tratarse" la señal.
+Para esto, se hace una correccion dentro de la recepcion de este dato por el Whisbone, el cual se conoce como Anti-Rebote (Debouncer). Esta correccion consiste en tomar el primer flanco de subida generado por cada salida y hacer un conteo esperando a que vuelva al nivel bajo logico. De esta manera, se toma el primer flanco de subida registrado al instante y con cada uno se hace la comparacion respectiva para el adecuado uso. 
 ![Salidas Encoder](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/encoder.png)
 
 ***
 ### Diagrama de conexión y circuitos
-A continuación se muestra el montaje que se utiliza para la detección de la matriz de sensores. P88, P93 y P95 representan los pines de conexión en la tarjeta de desarrollo (Matrix Creator), el pin DS puede ir conectado
-![Circuito de conexión del 74HC165](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/registro-desplazamiento-circuito.png)
 
 ***
 ### Control de componentes
 
 #### Control de Leds
-La siguiente máquina de estados muestra la forma en la que se realiza el control de la escritura de los 64 leds del panel de Pixel Kit
+La siguiente máquina de estados muestra la forma en la quese realiza el control de la escritura de los 64 leds del panel de Pixel Kit
 
 ![Máquina de estados para controlar los Leds RGB](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/controlled.png)
 
@@ -97,7 +99,7 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 + CARGA2: Estados que termina la carga de datos paralelos y establece el número de posiciones a leer.
 + CLOCK_UP-CLOCK_DOWN: Estados para control de la señal de clock que se envía al integrado.
 + LECTURA: Estado para tomar la entrada proveniente del integrado y almacenarla en un registro en el que la posición con el numero de sensor.
-+ RESET: Reinicio de las posiciones a leer el clock enable se pone en 1.
++ RESET: Reinicio de las posiciones a leer el clock enable s pone en 1.
 
 
 ***
@@ -107,6 +109,6 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 
 ***
 ## Pruebas de funcionamiento
-En el video se muestra el funcionamiento de las máquinas de estados para el control de los LEDs y del registro de desplazamiento, también se muestra el funcionamiento de la lectura del encoder. Como se ve con el encoder se selecciona el color con el que se desea iluminar los leds y luego con los pulsadores se eligen los LED a iluminar.
+En el video se muestra el funcionamiento de las máquinas de estados para el control de los LEDs y del regirtro de desplazamiento, también se muestra el funcionamiento de la lectura del encoder. Como se ve con el encoder se selecciona el color con el que se desea iluminar los leds y luego con los pulsadores se eligen los LED a iluminar.
 
 ![Prueba selección de color y de posición](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/prueba-com%E1%B9%95leta.gif)
