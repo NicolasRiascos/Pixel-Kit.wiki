@@ -69,7 +69,7 @@ La ventaja de los encoder en cuadratura es que, además de detectar la posición
 
 ***
 ### Diagrama de conexión y circuitos
-A continuación se muestra el montaje que se utiliza para la detección de la matriz de sensores
+A continuación se muestra el montaje que se utiliza para la detección de la matriz de sensores. P88, P93 y P95 representan los pines de conexión en la tarjeta de desarrollo (Matrix Creator), el pin DS puede ir conectado
 ![Circuito de conexión del 74HC165](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/registro-desplazamiento-circuito.png)
 
 ***
