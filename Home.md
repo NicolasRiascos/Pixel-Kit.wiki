@@ -97,6 +97,8 @@ A continuación se muestra el circuito de conexión del registro de desplazamien
 
 ***
 ### Planteamiento de Funcionamiento del RTOS
+Se busca hacer una RTOS la cual tiene 2 puntos de prioridad las cuales son mantener la interfaz de usuario estable y cumplir el proceso una vez iniciado. Las cules se plantean con procesos de verificación, estos seran implementados antes de que se ejecuten los cambios.
+
 ![RTOS](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/RTOS.png)
 
 + f_interfaz: Es la fase de la interfaz gráfica del usuario, la cual es la prioridad mantener, antes de hacer cualquier proceso.
