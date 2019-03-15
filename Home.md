@@ -91,11 +91,11 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 <img src="https://github.com/NicolasRiascos/Pixel-Kit/blob/master/lectura_posiciones.png" width="500">
 
 + READY: Estado de reposo y reinicio del módulo.
-+ CARGA: Estado en el que se cargan los datos de las entradas paralelas al registro de desplazamiento.
-+ H0, H1: Estados de señal en alto por el tiempo determinado anteriormente en timer, al terminar su proceso definen un nuevo valor de timer que será usado en el estado L1.
-+ L1: Estados de señal en nivel bajo durante el tiempo determinado anteriormente en timer.
-+ COUNT: Cuenta los leds que se han recorrido, se decide si se acaba el proceso o si es necesario repetir los pasos anteriores.
-+ RESET: Pone en espera la máquina de estados, al terminar envía una señal de done, pone en 0 el timer y pone la cuenta de leds en 0.
++ CARGA: Estado en el que se cargan los datos de las entradas paralelas al registro de desplazamiento, para ello la señal de Shift/Load se pone en 0 y el clock enable se pone en 1.
++ CARGA2: Estados que termina la carga de datos paralelos y establece el número de posiciones a leer.
++ CLOCK_UP-CLOCK_DOWN: Estados para control de la señal de clock que se envía al integrado.
++ LECTURA: Estado para tomar la entrada proveniente del integrado y almacenarla en un registro en el que la posición con el numero de sensor.
++ RESET: Reinicio de las posiciones a leer el clock enable s pone en 1.
 
 
 ***
