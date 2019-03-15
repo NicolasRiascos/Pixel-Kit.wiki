@@ -58,8 +58,8 @@ Este registro de desplazamiento se utiliza para poder sensar los 64 interruptore
 
 * Encoder Rotativo
 
-Un encoder rotativo es un dispositivo de amplio uso y de facil adquisicion```` que permite determinar la posición y velocidad angular de un accionamiento, y registrar la medición desde un procesador.
-ste tipo de encoder rotativo es un dispositivo incremental que proporciona un pulso digital cada vez que el encoder gira un determinado ángulo. El número de pulsos por vuelta depende del encoder empleado, siendo habitual 256 pulsos/vuelta.
+Un encoder rotativo es un dispositivo de amplio uso y de fácil adquisición```` que permite determinar la posición y velocidad angular de un accionamiento, y registrar la medición desde un procesador.
+Este tipo de encoder rotativo es un dispositivo incremental que proporciona un pulso digital cada vez que el encoder gira un determinado ángulo. El número de pulsos por vuelta depende del encoder empleado, siendo habitual 256 pulsos/vuelta.
 Internamente el encoder está formado por dos escobillas que deslizan sobre una pista de metálica con divisiones. Al girar el eje, una pequeña bola metálica cierra el contacto, actuando como un pulsador.
 Normalmente disponen de dos salidas formando un sistema equivalente a disponer dos pulsadores (Canal A y B). Estos pulsadores están desplazados uno respecto al otro, formando lo que se denomina un encoder en cuadratura.
 En un encoder en cuadratura existe un desfase entre ambos sensores de forma que la señal que producen está desplazada 90º eléctricos.
@@ -69,12 +69,14 @@ La ventaja de los encoder en cuadratura es que, además de detectar la posición
 
 ***
 ### Diagrama de conexión y circuitos
+A continuación se muestra el montaje que se utiliza para la detección de la matriz de sensores
+![]()
 
 ***
 ### Control de componentes
 
 #### Control de Leds
-La siguiente máquina de estados muestra la forma en la quese realiza el control de la escritura de los 64 leds del panel de Pixel Kit
+La siguiente máquina de estados muestra la forma en la que se realiza el control de la escritura de los 64 leds del panel de Pixel Kit
 
 ![Máquina de estados para controlar los Leds RGB](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/controlled.png)
 
@@ -95,7 +97,7 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 + CARGA2: Estados que termina la carga de datos paralelos y establece el número de posiciones a leer.
 + CLOCK_UP-CLOCK_DOWN: Estados para control de la señal de clock que se envía al integrado.
 + LECTURA: Estado para tomar la entrada proveniente del integrado y almacenarla en un registro en el que la posición con el numero de sensor.
-+ RESET: Reinicio de las posiciones a leer el clock enable s pone en 1.
++ RESET: Reinicio de las posiciones a leer el clock enable se pone en 1.
 
 
 ***
@@ -105,6 +107,6 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 
 ***
 ## Pruebas de funcionamiento
-En el video se muestra el funcionamiento de las máquinas de estados para el control de los LEDs y del regirtro de desplazamiento, también se muestra el funcionamiento de la lectura del encoder. Como se ve con el encoder se selecciona el color con el que se desea iluminar los leds y luego con los pulsadores se eligen los LED a iluminar.
+En el video se muestra el funcionamiento de las máquinas de estados para el control de los LEDs y del registro de desplazamiento, también se muestra el funcionamiento de la lectura del encoder. Como se ve con el encoder se selecciona el color con el que se desea iluminar los leds y luego con los pulsadores se eligen los LED a iluminar.
 
 ![Prueba selección de color y de posición](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/prueba-com%E1%B9%95leta.gif)
