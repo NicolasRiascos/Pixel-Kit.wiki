@@ -83,6 +83,8 @@ Para esto, se hace una correccion dentro de la recepcion de este dato por el Whi
 
 Es un módulo de micro-controlador, especializado para hacer uso de una antena de Wi-Fi y su protocolo, haciendo comunicación serial, en este caso, del protocolo UART que integra el microprocesador LM32. Está programado con comandos AT, a partir de un archivo de configuración en Python y en el bash de la terminal de Ubuntu. Trabaja a una taza de entrega de datos de 115200 baudios, configurados con una red fija, en este caso, la red de la universidad Nacional de Colombia. 
 
+![Pin-Out Módulo Wi-Fi ESP-1](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/esp-x.png)
+
 ***
 ### Diagrama de conexión y circuitos
 
