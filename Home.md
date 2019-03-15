@@ -158,7 +158,9 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 
 
 ***
-### Mapas De Registro
+### Piezas de corte
+
+![](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/corte_laser.png)
 
 
 
