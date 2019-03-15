@@ -78,6 +78,10 @@ Para esto, se hace una correccion dentro de la recepcion de este dato por el Whi
 ***
 ### Diagrama de conexión y circuitos
 
+A continuación se muestra el circuito de conexión del registro de desplazamiento 74HC165. P88, P93, P95 representan la conexión con los pines de la tarjeta de desarrollo MATRIX CREATOR. Q7 puede ir conectado a l pin DS (entrada serial) de otro registro de desplazamiento, dando la posibilidad de leer mas sensores(botones), o al pin P99 de la MATRIX, en caso de ser el ultimo registro que se conecta en el arreglo.
+
+![](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/registro-desplazamiento-circuito.png)
+
 ***
 ### Funcionalidad del sistema del Pixel Kit
 ![Diagrama de Flujo](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Diagrama%20en%20blanco.png)
