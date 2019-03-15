@@ -120,7 +120,17 @@ Y a continuación se muestra el control de estado de transmisión y recepción p
 
 ![Control Rx](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/EstadosTx.png)
 
++ IDLE: Estado de transmisión en el que mantiene la UART.
++ START: inicio para la transmisión.
++ DATA: Estado de _ocupado_ transmitiendo.
++ STOP: Cese de transmisión.
+
 ![Control Rx](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/EstadosRx.png)
+
++ IDLE: Estado de recepción en el que mantiene la UART.
++ START: inicio para la recepción.
++ DATA: Estado de _ocupado_ en recepción.
++ STOP: Cese de recepción.
 
 #### Control Registros de Desplazamiento
 Para determinar en que secciones de la matriz de sensores se introduce un pixel acrílico se utiliza la siguiente máquina de estados para controlar el registro de desplazamiento.
