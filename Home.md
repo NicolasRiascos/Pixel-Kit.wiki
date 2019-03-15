@@ -1,5 +1,7 @@
 # PIXEL KIT
 
+![](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/pixel_creado.png)
+
 ***
 ## Integrantes
 + Harold Nicolás Riascos Molina (hnriascosm@unal.edu.co)
