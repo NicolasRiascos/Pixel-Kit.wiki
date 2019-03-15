@@ -77,7 +77,7 @@ Para esto, se hace una correccion dentro de la recepcion de este dato por el Whi
 
 ***
 ### Funcionalidad del sistema del Pixel Kit
-![Salidas Encoder](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/encoder.png)
+![Diagrama de Flujo](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Diagrama%20en%20blanco.png)
 
 ***
 ### Control de componentes
