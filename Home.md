@@ -65,11 +65,12 @@ Normalmente disponen de dos salidas formando un sistema equivalente a disponer d
 En un encoder en cuadratura existe un desfase entre ambos sensores de forma que la señal que producen está desplazada 90º eléctricos.
 La ventaja de los encoder en cuadratura es que, además de detectar la posición y la velocidad, permiten determinar el sentido de giro.Si se toma como origen de eventos los flancos de subida o bajada del Canal A. Al girar en el sentido CW, se producirán los eventos t0, t1, t2, t3… tn. Si en estos eventos se mira el Canal B,la señal A es siempre inversa al Canal B. Si invertimos el sentido de giro, e igualmente tomamos como referencia los flancos de bajada o subida del Canal A, vemos que en los instantes (t0, t1, t2, t3… tn) la señal del Canal A y B son siempre idénticas.
 
+![Salidas Encoder](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/encoder.png)
 
 * Tratamiento Anti-Rebote
 Con el uso del dispositivo Encoder, se acarrea un inconveniente proviniente del mismo dispositivo. Durante el giro del encoder, se presenta una elevacion en el voltaje de las salidas A y B que se mantienen durante un intervalo de tiempo, pero al inicio de este intervalo hay una perturbaciones que prevalencen brevemente, mostrando lecturas erroneas que entorpecen la medida, y siendo necesarios tener esta informacion desde que se recibe para determinar la direccion de giro, debe "tratarse" la señal.
 Para esto, se hace una correccion dentro de la recepcion de este dato por el Whisbone, el cual se conoce como Anti-Rebote (Debouncer). Esta correccion consiste en tomar el primer flanco de subida generado por cada salida y hacer un conteo esperando a que vuelva al nivel bajo logico. De esta manera, se toma el primer flanco de subida registrado al instante y con cada uno se hace la comparacion respectiva para el adecuado uso. 
-![Salidas Encoder](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/encoder.png)
+
 
 ***
 ### Diagrama de conexión y circuitos
