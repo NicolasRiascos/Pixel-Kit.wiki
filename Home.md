@@ -76,6 +76,10 @@ Para esto, se hace una correccion dentro de la recepcion de este dato por el Whi
 ### Diagrama de conexión y circuitos
 
 ***
+### Funcionalidad del sistema del Pixel Kit
+![Salidas Encoder](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/encoder.png)
+
+***
 ### Control de componentes
 
 #### Control de Leds
