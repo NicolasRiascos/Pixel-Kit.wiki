@@ -105,7 +105,7 @@ A continuación se muestra el circuito de conexión del registro de desplazamien
 ### Control de componentes
 
 #### Control de Leds
-La siguiente máquina de estados muestra la forma en la quese realiza el control de la escritura de los 64 leds del panel de Pixel Kit
+La siguiente máquina de estados muestra la forma en la que se realiza el control de la escritura de los 64 leds del panel de Pixel Kit
 
 ![Máquina de estados para controlar los Leds RGB](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/controlled.png)
 
@@ -115,6 +115,12 @@ La siguiente máquina de estados muestra la forma en la quese realiza el control
 + L1: Estados de señal en nivel bajo durante el tiempo determinado anteriormente en timer.
 + COUNT: Cuenta los leds que se han recorrido, se decide si se acaba el proceso o si es necesario repetir los pasos anteriores.
 + RESET: Pone en espera la máquina de estados, al terminar envía una señal de done, pone en 0 el timer y pone la cuenta de leds en 0.
+
+Y a continuación se muestra el control de estado de transmisión y recepción para el UART
+
+![Control Rx](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/EstadosTx.png)
+
+![Control Rx](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/EstadosRx.png)
 
 #### Control Registros de Desplazamiento
 Para determinar en que secciones de la matriz de sensores se introduce un pixel acrílico se utiliza la siguiente máquina de estados para controlar el registro de desplazamiento.
