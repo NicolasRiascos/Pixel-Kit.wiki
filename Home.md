@@ -95,6 +95,12 @@ A continuación se muestra el circuito de conexión del registro de desplazamien
 ![Diagrama de Flujo](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Diagrama%20en%20blanco.png)
 
 ***
+### Mapa de Memoria de Perifericos
+![Diagrama de Flujo](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Mapa%20de%20Memoria.png)
+
+
+
+***
 ### Control de componentes
 
 #### Control de Leds
@@ -125,7 +131,7 @@ Para determinar en que secciones de la matriz de sensores se introduce un pixel 
 ***
 ### Mapas De Registro
 
-### Mapas De Memoria
+
 
 ***
 ## Pruebas de funcionamiento
