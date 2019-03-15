@@ -58,7 +58,7 @@ Este registro de desplazamiento se utiliza para poder sensar los 64 interruptore
 
 * Encoder Rotativo
 
-Un encoder rotativo es un dispositivo genérico que permite determinar la posición y velocidad angular de un accionamiento, y registrar la medición desde un procesador.
+Un encoder rotativo es un dispositivo de amplio uso y de facil adquisicion```` que permite determinar la posición y velocidad angular de un accionamiento, y registrar la medición desde un procesador.
 ste tipo de encoder rotativo es un dispositivo incremental que proporciona un pulso digital cada vez que el encoder gira un determinado ángulo. El número de pulsos por vuelta depende del encoder empleado, siendo habitual 256 pulsos/vuelta.
 Internamente el encoder está formado por dos escobillas que deslizan sobre una pista de metálica con divisiones. Al girar el eje, una pequeña bola metálica cierra el contacto, actuando como un pulsador.
 Normalmente disponen de dos salidas formando un sistema equivalente a disponer dos pulsadores (Canal A y B). Estos pulsadores están desplazados uno respecto al otro, formando lo que se denomina un encoder en cuadratura.
