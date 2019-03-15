@@ -144,5 +144,6 @@ En el video se muestra el funcionamiento de las máquinas de estados para el con
 ![Tablero Pixel Kit](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/Pixel_funcionando%20(1).gif)
 
 ## Simulaciones
+En esta simulación se pueden observar las señales de control de carga de datos paralelos del registro de desplazamiento 74HC165 (ce y pl) y la posterior lectura de los datos que se ingresan, lo cuales se almacenan en el registro asignación
 
 ![Simulación Modulo Read_buttons](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/simulacion_botones.png)
