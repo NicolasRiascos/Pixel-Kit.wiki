@@ -86,7 +86,9 @@ La siguiente máquina de estados muestra la forma en la quese realiza el control
 + RESET: Pone en espera la máquina de estados, al terminar envía una señal de done, pone en 0 el timer y pone la cuenta de leds en 0.
 
 #### Control Registros de Desplazamiento
+Para determinar en que secciones de la matriz de sensores se introduce un pixel acrílico se utiliza la siguiente máquina de estados para controlar el registro de desplazamiento.
 
+![Maquina de estados para controlar el 74HC165](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/lectura_posiciones.png)
 
 ***
 ### Mapas De Registro
