@@ -81,8 +81,7 @@ Para esto, se hace una correccion dentro de la recepcion de este dato por el Whi
 
 * **Módulo Wi-Fi ESP-8266 ESP-1**
 
-Es un módulo de micro-controlador, especializado para hacer uso de una antena de Wi-Fi y su protocolo, haciendo comunicación serial, en este caso, del protocolo UART que integra el microprocesador LM32. Está programado con comandos AT, a partir de un archivo de configuración en Python y en el bash de la terminal de Ubuntu. Trabaja a una taza de entrega de datos de 115200 baudios, configurados con una red fija, en este caso, la red de la universidad Nacional de Colombia. 
-
+Es un módulo de micro-controlador, especializado para hacer uso de una antena de Wi-Fi y su protocolo, haciendo comunicación serial, en este caso, del protocolo UART que integra el microprocesador LM32. Está programado con comandos AT, a partir de un archivo de configuración en Python y en el bash de la terminal de Ubuntu. Trabaja a una taza de entrega de datos de 115200 baudios, configurados con una red fija, en este caso, la red de la universidad Nacional de Colombia. Cuenta con una alimentación de requerimiento de 3.3 V, un _Chanel Power_ se mantiene conectado en 1, para mantenerlo habilitado, mientras un pin de _Reset_ se mantiene en 0, para garantiza el mantenimiento de configuración. La comunicación que espera garantizarse, se da a partir de cuál pin GPIO sería conectado en 1, mientras el otro se mantiene en 0. Con GPIO0 puesto a alimentación y GPIO2 a tierra, se garantiza trabajar a partir del protocolo SPI, mientras en el caso opuesto se garantiza trabajar con UART. Para lo configuración, tanto GPIO0 como GPIO2, se omiten en la conexión. Igualmente, en la configuración previa, _Reset_ se omite. 
 ![Pin-Out Módulo Wi-Fi ESP-1](https://github.com/NicolasRiascos/Pixel-Kit/blob/master/esp-x.png)
 
 ***
